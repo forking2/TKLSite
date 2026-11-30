@@ -6,8 +6,11 @@
   <component name="ChangeListManager">
     <list default="true" id="8634c495-0b7d-496b-86da-7d9263340db4" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TKLSite/feedback/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/feedback/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TKLSite/gallery/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/gallery/models.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/TKLSite/news/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/news/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TKLSite/tklsite/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/tklsite/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TKLSite/staff_data/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/staff_data/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TKLSite/static_data/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/static_data/models.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +31,13 @@
         <mcp-tool-approvals />
       </mcp-server-settings>
     </assistant-settings>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -71,7 +81,7 @@
       <option name="presentableId" value="Default" />
       <updated>1795945028616</updated>
       <workItem from="1795945029919" duration="71000" />
-      <workItem from="1796054792995" duration="3532000" />
+      <workItem from="1796054792995" duration="8898000" />
     </task>
     <servers />
   </component>
