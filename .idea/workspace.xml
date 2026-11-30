@@ -5,11 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8634c495-0b7d-496b-86da-7d9263340db4" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/DjangoFinalProj.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/djangofinalproj.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TKLSite/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/.idea/dbnavigator.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TKLSite/news/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/news/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TKLSite/tklsite/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/TKLSite/tklsite/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -73,7 +71,7 @@
       <option name="presentableId" value="Default" />
       <updated>1795945028616</updated>
       <workItem from="1795945029919" duration="71000" />
-      <workItem from="1796054792995" duration="2398000" />
+      <workItem from="1796054792995" duration="3532000" />
     </task>
     <servers />
   </component>
