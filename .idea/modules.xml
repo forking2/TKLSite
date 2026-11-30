@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/DjangoFinalProj.iml" filepath="$PROJECT_DIR$/.idea/DjangoFinalProj.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/djangofinalproj.iml" filepath="$PROJECT_DIR$/.idea/djangofinalproj.iml" />
     </modules>
   </component>
 </project>
