@@ -7,6 +7,13 @@ class News(models.Model):
     content = models.CharField(max_length=1024, verbose_name="Content")
     published_at = models.DateField(verbose_name="Date of publish", db_default=Now())
 
+    class Meta:
+        verbose_name = "News"
+        verbose_name_plural = "News"
+
+    def __str__(self):
+        return f"{self.title}"
+
 class NewsImage(models.Model):
     news = models.ForeignKey(
         News,
